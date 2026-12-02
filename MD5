@@ -1,0 +1,13 @@
+0c407209bf665644a0db9e2fbc03b6a0 *DESCRIPTION
+194a33398182cb8d55e432a2e73c9ef2 *NAMESPACE
+d44fcf1dfc3178f7b89016cdf1c98e92 *R/gg.sn.R
+4cc48a761927dc5c00771a71e30dd6ee *R/gg.sun.R
+dd9de9e8eb686824993683202ab6e643 *R/zzz.R
+483ca4b63e1b29f5acd483b97b35fe71 *inst/CITATION
+8ba56d7b9f868d6b3edb9110c331d64e *inst/NEWS.Rd
+6d75ba06bbcdcde1beac26dcb148c5e3 *man/gg.sn-package.Rd
+c258147076afd1e3cc363177ab769d94 *man/plot.SECdistr.Rd
+e38c193838ed238bb607165e756c8fc3 *man/plot.SUNdistr-method.Rd
+47b7d87c5ec9f8c52acd45095fc750b9 *man/plot.fitdistr.grouped.Rd
+70eba5153268a7f7be6460bd8b10220a *man/plot.selm.Rd
+8f0bd2c9d9ea9216b90de548d3c0d53c *man/plot2D.SymmModulated.Rd

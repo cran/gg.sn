@@ -1,0 +1,23 @@
+import(methods)
+import(sn)
+importFrom(sn, dp2cp, makeSECdistr, modeSECdistr, marginalSECdistr)  
+import(mnormt)
+import(ggplot2)
+exportMethods(plot)
+importFrom(mnormt, pd.solve)
+
+# exportClasses(SECdistrUv)
+
+importFrom(ggplot2,
+  ggplot, geom_line, geom_point, geom_contour, geom_abline, coord_cartesian, 
+  xlim, ylim, labs, annotate)
+importFrom(patchwork, plot_layout,  plot_annotation)
+  
+importFrom(stats, dt, pf, qf, quantile, var, cov2cor, weights)
+importFrom(graphics, par, hist, abline, lines, title) 
+importFrom(grDevices, dev.interactive, devAskNewPage, extendrange, contourLines)
+importFrom("utils", "packageDescription")
+
+# S3method(plot, fitdistr.grouped, plot.fitdistr.grouped)
+exportMethods(plot)
+export(plot2D.SymmModulated)

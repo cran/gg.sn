@@ -1,0 +1,22 @@
+
+citHeader("To cite the 'gg.sn' package in publications, use:")
+
+if(!exists("meta") || is.null(meta)) meta <- packageDescription("gg.sn")
+
+bibentry(bibtype ="manual",
+  title = paste("The {R} package \\texttt{gg.sn}: ",
+     "new graphics for the  \\texttt{sn} package",
+     "(version ",  meta$Version, ").", sep=""),
+  author = person(given="Adelchi", family="Azzalini"),,
+  address = "Universit\\`a degli Studi di Padova, Italia",
+  year    = substr(meta$Date, 1, 4),
+  note    = "Home page: \\url{http://azzalini.stat.unipd.it/SN/}",
+  url     = "https://cran.r-project.org/package=gg.sn",
+         
+textVersion = paste("Azzalini, A. (", substr(meta$Date, 1, 4), "). ",
+  "The R package 'gg.sn': new graphics for the 'sn' package ",  
+  "(version ", meta$Version, "). ",
+  "URL http://azzalini.stat.unipd.it/SN/,https://cran.r-project.org/package=gg.sn",  
+   sep="")
+)
+
